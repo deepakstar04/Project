@@ -1,0 +1,23 @@
+We Build a Company Attended Attendance System
+ Web App Technologies
+    Frontend  :--  Html, CSS, JavaScript
+    Backend   :--  Node.Js (Express.js)
+    Database  :--  MongoDB
+
+    1. Project Initialization
+
+Create a project folder.
+
+Initialize Node.js: npm init -y
+
+Install Express and MongoDB driver: npm install express mongoose (or mongodb directly).
+
+Core API Structure
+
+You'll define API routes that the frontend will call.
+
+POST /api/start-automation: This route accepts parameters from the user (e.g., target website URL, data to input) and initiates the automated task.
+
+GET /api/status/:id: The frontend periodically calls this route to check the status of the running automation job (:id is the job ID).
+
+POST /api/user-input/:id: This is the "attended" part. If the automation needs human intervention (e.g., to solve a CAPTCHA or validate data), it pauses, and the user submits the required input to this route.

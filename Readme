@@ -1,0 +1,20 @@
+We Backend Developer, work on Backend Project 
+user authentication
+ user post likh paayega 
+ login and reg
+ logout
+post creation
+post like
+post delete
+
+
+
+Backend file Setup 
+    Start With Node Js 
+    npm init (defolt) then first install Express, mongoose
+    then install bcrypt jsonwebtoken cookie-parser
+
+
+    
+
+

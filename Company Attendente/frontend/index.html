@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attended Automation Console</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🤖 Attended Bot Console</h1>
+
+        <div id="setup-panel" class="panel">
+            <h3>1. Start New Job</h3>
+            <input type="text" id="target-url" placeholder="Enter Target URL" value="https://example.com" />
+            <button onclick="startJob()">🚀 Launch Bot</button>
+        </div>
+
+        <div id="status-panel" class="panel hidden">
+            <h3>2. Live Status</h3>
+            <div class="status-indicator">
+                Status: <span id="current-status" class="badge">Idle</span>
+            </div>
+            <div id="logs-container" class="logs-box">
+                </div>
+        </div>
+
+        <div id="intervention-panel" class="panel warning hidden">
+            <h3>⚠️ Human Intervention Required</h3>
+            <p id="intervention-prompt">The bot needs your help!</p>
+            <input type="text" id="user-input-value" placeholder="Enter required data (e.g. CAPTCHA)..." />
+            <button onclick="sendUserInput()">✅ Submit & Resume</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

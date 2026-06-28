@@ -1,0 +1,54 @@
+I want to make rendam number pic color pic game 
+
+so i woant to make an appliction that any one paly after login or regester 
+
+in user regester then login and play the game but at first the add the starting minimam baclnce 
+
+add minimam balece strating form 300 rs
+
+if add the just show the balence page 
+
+and play concole 
+
+Start for projcet 
+
+at firs the Backend Part 
+
+1. regester the user 
+    if enter detale find the error then allredy register .
+    the go to loging button 
+
+    a. Create a regestation form useing Mobile No. 
+
+        User Name ............  User Mobile NO. ............
+        user Email ...........  user Passward ..............
+        Comfom Passeard ................ 
+        Sumbit otp ..............
+
+        send email comformtion otp or Mobile otp ...........
+
+        if verfication suscessfull the all acces 
+        
+2. Login the using Mobile 
+
+    if loging error then arte create an account 
+
+    then the go to regestaation form 
+
+    login form 
+     
+     enter user name ............
+
+     Enter Mobile no. ..........
+
+     Enter Otp .............
+
+     Enter sumbit if wrong otp the arlt invlet otp 
+    
+    enter max 3 time worng otp then try angen 
+
+    if enter 3 time worng detale the block for 24 hour 
+
+    else enter right otp the loging sucessfull /  rederat the home page and profile page updet 
+
+    and every tning acces 
